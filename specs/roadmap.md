@@ -4,8 +4,6 @@ Finish one phase, with its tests, before starting the next. Each phase has its
 own spec, branch and at least one merged pull request. A phase may be split into
 several pull requests, but two phases are never combined.
 
-**Deadline: 10 January 2027.** Aim to finish Phase 9 by 7 January, to leave time
-for fixes.
 
 A phase is checked off in its own pull request, once the user confirms its checks
 pass.
