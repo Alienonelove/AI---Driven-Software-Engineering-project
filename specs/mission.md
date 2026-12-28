@@ -4,7 +4,6 @@ HelpHub is a simple customer support desk for a made-up laptop company.
 Customers report problems and find answers. The support team handles every
 problem in one place.
 
-It is the IT 502 course project, due on 10 January 2027.
 
 ## Who it is for
 
