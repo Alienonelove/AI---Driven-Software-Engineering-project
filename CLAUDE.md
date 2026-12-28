@@ -16,9 +16,9 @@ If a request conflicts with these files, say so and ask before continuing.
 ## Workflow for every phase
 
 1. **Branch.** Confirm the previous phase is merged. Update `main`, then create
-   `phase-N-short-name`.
+   `feature/phase-<N>-<short-name>`.
 2. **Specify.** Ask the user about anything unclear. Then write three files in
-   `specs/phase-N-short-name/`:
+   `specs/YYYY-MM-DD-<feature-name>/`, dated the day the spec is created:
    - `requirements.md`: what the phase must do, and what it leaves out
    - `plan.md`: small, numbered task groups, in order
    - `validation.md`: the checks that prove the phase is done, including tests
@@ -34,7 +34,14 @@ If a request conflicts with these files, say so and ask before continuing.
    before the merge, so each phase stays in its own pull request.
 
 The constitution pull request (Phase 1a) is the only one without these three
-files. The Phase 1b setup uses the branch and folder `phase-1-setup`.
+files. It also keeps its original branch name, `phase-1-constitution`. The branch and
+folder names above apply to every phase from 1b on.
+
+## Code folders
+
+- `backend/`: the ASP.NET Core API, the MCP server and their tests
+- `frontend/`: the React app
+- `infra/`: Terraform and deployment files
 
 ## Git
 
