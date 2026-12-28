@@ -7,12 +7,13 @@ several pull requests, but two phases are never combined.
 **Deadline: 10 January 2027.** Aim to finish Phase 9 by 7 January, to leave time
 for fixes.
 
-A phase is checked off after its pull request is merged.
+A phase is checked off in its own pull request, once the user confirms its checks
+pass.
 
 ## Phases
 
 - [ ] **Phase 1: Constitution and setup** (two pull requests)
-  - [ ] 1a. Constitution: mission, tech stack, roadmap and agent rules.
+  - [x] 1a. Constitution: mission, tech stack, roadmap and agent rules.
   - [ ] 1b. Setup: backend, React app and PostgreSQL run locally, and CI runs
     the tests on every pull request.
   - Demo: start the project and see the React page show a healthy API.
