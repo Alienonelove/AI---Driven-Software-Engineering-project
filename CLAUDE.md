@@ -26,7 +26,8 @@ If a request conflicts with these files, say so and ask before continuing.
 
    Show them to the user. Commit them after approval, before writing any code.
 3. **Build.** Do one task group at a time, with its tests. Run the tests, show
-   the result, and make one commit. Then start the next group.
+   the result, make one commit, and push the phase branch. Then start the next
+   group.
 4. **Validate.** The user runs the checks in `validation.md` and opens the pull
    request. Give the user the commands and a suggested PR title and description.
 5. **Update.** Once the user confirms the checks pass, update the roadmap and

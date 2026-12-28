@@ -56,7 +56,8 @@ pass.
 
 - [ ] **Phase 10: README and final checks**
   - README has the live URL, local setup, tests and MCP connection steps. Every
-    course requirement is checked on the live app, and known bugs are fixed.
+    course requirement is checked on the live app, all CI checks are green, and
+    known bugs are fixed.
   - Demo: follow the README from a fresh clone.
 
 ## Things the project owner must arrange
