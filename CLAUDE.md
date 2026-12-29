@@ -74,4 +74,15 @@ folder names above apply to every phase from 1b on.
 
 ## Commands
 
-Added in Phase 1b, once the project can run.
+Run these from the repository root, with Docker running. First-time setup is in
+`README.md`.
+
+- Start the database: `docker compose up -d --wait`
+- Start the API: `dotnet run --project backend/src/HelpHub.Api`
+  (`http://localhost:5080`)
+- Start the React app: `npm --prefix frontend run dev` (`http://localhost:5173`)
+- Backend tests: `dotnet test backend`
+- Frontend tests: `npm --prefix frontend test`
+- Frontend type-check and build: `npm --prefix frontend run build`
+- Stop the API or React app: Ctrl+C
+- Stop the database and keep its data: `docker compose down`
