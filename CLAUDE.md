@@ -26,13 +26,14 @@ If a request conflicts with these files, say so and ask before continuing.
 
    Show them to the user. Commit them after approval, before writing any code.
 3. **Build.** Do one task group at a time, with its tests. Run the tests, show
-   the result, make one commit, and push the phase branch. Then start the next
-   group.
-4. **Validate.** The user runs the checks in `validation.md` and opens the pull
-   request. Give the user the commands and a suggested PR title and description.
+   the result, and make one local commit. Then start the next group.
+4. **Validate.** The user runs the checks in `validation.md`, pushes the branch
+   and opens the pull request. Give the user the commands and a suggested PR
+   title and description.
 5. **Update.** Once the user confirms the checks pass, update the roadmap and
-   any spec that no longer matches the code. Commit this to the same branch
-   before the merge, so each phase stays in its own pull request.
+   any spec that no longer matches the code. Commit this locally on the same
+   branch. The user pushes it before the merge, so each phase stays in its own
+   pull request.
 
 The constitution pull request (Phase 1a) is the only one without these three
 files. It also keeps its original branch name, `phase-1-constitution`. The branch and
@@ -46,9 +47,10 @@ folder names above apply to every phase from 1b on.
 
 ## Git
 
-- Never commit or push directly to `main`. The first commit, with the README and
+- Never run `git push` or open a pull request. Only commit locally. The user
+  tests, pushes, and opens and merges pull requests.
+- Never commit directly to `main`. The first commit, with the README and
   `.gitignore`, was the only exception.
-- The user opens and merges pull requests. Do not do either unless asked.
 - Never combine two phases in one branch or pull request.
 - Keep commits small, with a short message that says what changed.
 - Do not rewrite pushed history.
