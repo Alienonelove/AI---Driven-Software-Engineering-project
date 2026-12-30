@@ -8,7 +8,8 @@ owner, recorded in the decision log below before any code changes.
 - **Backend:** C#, .NET 10, ASP.NET Core Web API
 - **Database:** PostgreSQL, with EF Core and the Npgsql provider
 - **Frontend:** React, TypeScript, Vite
-- **Backend tests:** xUnit
+- **Backend tests:** xUnit, with Testcontainers for real PostgreSQL
+- **Frontend tests:** Vitest and Testing Library
 - **Login:** ASP.NET Core cookie authentication
 - **Automation:** n8n, alerting through Telegram
 - **MCP server:** the official C# MCP SDK
@@ -106,3 +107,7 @@ Add new decisions at the end. Do not rewrite old ones.
    including full-text. It needs no embedding model or vector database.
 3. **2026-12-28, test CI starts in Phase 1:** the course requires tests on every
    pull request. Deployment stays in Phase 9.
+4. **2026-12-29, Testcontainers for backend tests:** each test run starts its own
+   PostgreSQL container, the same way locally and in CI. It needs Docker running.
+5. **2026-12-29, Vitest and Testing Library for frontend tests:** the first stack
+   named no frontend test tool. Vitest uses the same config as Vite.
