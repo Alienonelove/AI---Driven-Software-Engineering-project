@@ -10,9 +10,9 @@ pass.
 
 ## Phases
 
-- [ ] **Phase 1: Constitution and setup** (two pull requests)
+- [x] **Phase 1: Constitution and setup** (three pull requests)
   - [x] 1a. Constitution: mission, tech stack, roadmap and agent rules.
-  - [ ] 1b. Setup: backend, React app and PostgreSQL run locally, and CI runs
+  - [x] 1b. Setup: backend, React app and PostgreSQL run locally, and CI runs
     the tests on every pull request.
   - Demo: start the project and see the React page show a healthy API.
 
